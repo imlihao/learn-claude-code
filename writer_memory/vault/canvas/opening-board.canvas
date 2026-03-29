@@ -1,0 +1,57 @@
+{
+  "nodes": [
+    {
+      "id": "ayan",
+      "type": "file",
+      "file": "characters/lin-ayan.md",
+      "x": 0,
+      "y": 0,
+      "width": 320,
+      "height": 220
+    },
+    {
+      "id": "city",
+      "type": "file",
+      "file": "world/harbor-city.md",
+      "x": 420,
+      "y": 0,
+      "width": 320,
+      "height": 220
+    },
+    {
+      "id": "debt",
+      "type": "file",
+      "file": "plots/opening-debt.md",
+      "x": 210,
+      "y": 280,
+      "width": 320,
+      "height": 220
+    }
+  ],
+  "edges": [
+    {
+      "id": "ayan-city",
+      "fromNode": "ayan",
+      "fromSide": "right",
+      "toNode": "city",
+      "toSide": "left",
+      "label": "lived and worked here"
+    },
+    {
+      "id": "ayan-debt",
+      "fromNode": "ayan",
+      "fromSide": "bottom",
+      "toNode": "debt",
+      "toSide": "top",
+      "label": "must repay"
+    },
+    {
+      "id": "city-debt",
+      "fromNode": "city",
+      "fromSide": "bottom",
+      "toNode": "debt",
+      "toSide": "top",
+      "label": "deadline shaped by curfew"
+    }
+  ]
+}
